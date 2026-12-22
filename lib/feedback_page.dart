@@ -118,7 +118,11 @@ class _FeedbackPageState extends State<FeedbackPage> {
       String? fileUrl;
       if (_uploadedFile != null) {
         fileUrl = await _uploadFile(_uploadedFile!);
-        // If upload fails, fileUrl will be null, but we still submit the feedback
+        // SIMULATED CR-01: stop submission if the image upload failed,
+        // so no false "Feedback Submitted" message and no empty fileUrl is saved
+        if (fileUrl == null) {
+          return; // _uploadFile already showed the error SnackBar
+        }
       }
 
       await FirebaseFirestore.instance.collection('feedback').add({
