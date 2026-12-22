@@ -10,7 +10,8 @@ plugins {
 
 android {
     namespace = "com.example.magic_touch"
-    compileSdk = flutter.compileSdkVersion
+    // SIMULATED CR-02: explicit SDK config for newer Android compatibility
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
     compileSdkVersion = "android-36"
 
@@ -30,7 +31,8 @@ android {
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
+        // SIMULATED CR-02: explicit SDK config for newer Android compatibility
+        targetSdk = 37
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
