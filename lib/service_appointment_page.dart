@@ -27,6 +27,15 @@ class _ServicesAppointmentPageState extends State<ServicesAppointmentPage> {
   List<Map<String, dynamic>> services = [];
   bool isLoading = true;
 
+  // CR-03: Service Listing Improvement
+  // Simulated implementation - sorting functionality stub.
+  // Full functionality has not been implemented or tested.
+
+  void sortServicesAlphabetically() {
+  // TODO: Implement user-selectable A-Z sorting.
+  // TODO: Preserve service selection and cart consistency.
+  }
+
   @override
   void initState() {
     super.initState();
