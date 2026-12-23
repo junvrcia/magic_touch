@@ -10,7 +10,10 @@ plugins {
 
 android {
     namespace = "com.example.magic_touch"
-    compileSdk = flutter.compileSdkVersion
+    // SIMULATED CR-02: SDK levels pinned explicitly. Update to 37 was attempted but
+    // blocked (SDK platform error); not applied, as it needs build changes outside this CR's scope.
+    compileSdk = 36
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
     compileSdkVersion = "android-36"
 
@@ -30,7 +33,9 @@ android {
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion
-        targetSdk = flutter.targetSdkVersion
+        // SIMULATED CR-02: SDK levels pinned explicitly. Update to 37 was attempted but
+        // blocked (SDK platform error); not applied, as it needs build changes outside this CR's scope.
+        targetSdk = 36
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
